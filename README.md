@@ -68,6 +68,10 @@ python eye.py
 
 This project uses a video file (`eye.mp4`) as input and converts its frames into ASCII art. The animation runs locally using Pygame.
 
+## Deployment
+
+<a href="https://lnkd.in/p/gBZjTx3k">Click Me!</a>
+
 ## 👩‍💻 Author
 
 **Trisha Kumari**
